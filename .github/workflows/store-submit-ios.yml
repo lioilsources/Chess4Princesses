@@ -1,0 +1,44 @@
+name: Submit iOS for review
+
+# Manual: puts a TestFlight build into App Store review, replacing the version waiting there.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version string, e.g. 1.0.10'
+        required: true
+      build:
+        description: 'Build number (TestFlight), e.g. 10'
+        required: true
+      dry_run:
+        description: 'Only print the current state'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Submit
+        env:
+          API_KEY_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_ID }}
+          API_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_API_ISSUER_ID }}
+          API_KEY_BASE64: ${{ secrets.APP_STORE_CONNECT_API_KEY_BASE64 }}
+          VERSION: ${{ inputs.version }}
+          BUILD: ${{ inputs.build }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: |
+          export APP_STORE_CONNECT_API_KEY_PATH="$RUNNER_TEMP/asc_key.json"
+          python3 - <<'EOF'
+          import base64, json, os
+          json.dump({"key_id": os.environ["API_KEY_ID"], "issuer_id": os.environ["API_ISSUER_ID"],
+                     "key": base64.b64decode(os.environ["API_KEY_BASE64"]).decode()},
+                    open(os.environ["APP_STORE_CONNECT_API_KEY_PATH"], "w"))
+          EOF
+          python3 tool/asc_submit_review.py "$VERSION" "$BUILD" $DRY
+          rm -f "$APP_STORE_CONNECT_API_KEY_PATH"
