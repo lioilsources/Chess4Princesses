@@ -228,6 +228,17 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settingsClassicHint => '대국에서 군대 캐릭터 대신 보여요.';
 
   @override
+  String get settingsRate => '앱 평가하기';
+
+  @override
+  String get parentGateTitle => '부모님용';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b는 얼마인가요?';
+  }
+
+  @override
   String get liveBadge => '라이브';
 
   @override

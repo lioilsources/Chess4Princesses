@@ -228,6 +228,17 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsClassicHint => '在对局中代替军队角色。';
 
   @override
+  String get settingsRate => '给应用评分';
+
+  @override
+  String get parentGateTitle => '家长专用';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b 等于多少？';
+  }
+
+  @override
   String get liveBadge => '直播';
 
   @override
@@ -501,6 +512,17 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settingsClassicHint => '在對局中取代軍隊角色。';
+
+  @override
+  String get settingsRate => '為 App 評分';
+
+  @override
+  String get parentGateTitle => '家長專用';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b 等於多少？';
+  }
 
   @override
   String get liveBadge => '直播';

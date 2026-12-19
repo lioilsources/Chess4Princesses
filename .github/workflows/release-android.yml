@@ -72,11 +72,11 @@ jobs:
 
       - name: Build release AAB
         working-directory: .
-        run: flutter build appbundle --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }}
+        run: flutter build appbundle --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }} --dart-define=APP_VERSION="$BUILD_NAME"
 
       - name: Build release APK
         working-directory: .
-        run: flutter build apk --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }}
+        run: flutter build apk --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }} --dart-define=APP_VERSION="$BUILD_NAME"
 
       - name: Verify APK signing certificate
         run: |

@@ -232,6 +232,17 @@ class AppLocalizationsVi extends AppLocalizations {
       'Trong ván cờ, thay cho các nhân vật của đội quân.';
 
   @override
+  String get settingsRate => 'Đánh giá ứng dụng';
+
+  @override
+  String get parentGateTitle => 'Dành cho phụ huynh';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b bằng bao nhiêu?';
+  }
+
+  @override
   String get liveBadge => 'Trực tiếp';
 
   @override

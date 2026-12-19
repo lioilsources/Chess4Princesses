@@ -233,6 +233,17 @@ class AppLocalizationsMl extends AppLocalizations {
       'കളികളിൽ സൈന്യത്തിന്റെ കഥാപാത്രങ്ങൾക്ക് പകരം.';
 
   @override
+  String get settingsRate => 'ആപ്പ് റേറ്റ് ചെയ്യുക';
+
+  @override
+  String get parentGateTitle => 'രക്ഷിതാക്കൾക്ക്';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b എത്ര?';
+  }
+
+  @override
   String get liveBadge => 'തത്സമയം';
 
   @override

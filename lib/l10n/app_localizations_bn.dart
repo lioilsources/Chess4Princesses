@@ -229,6 +229,17 @@ class AppLocalizationsBn extends AppLocalizations {
   String get settingsClassicHint => 'খেলায় সেনাবাহিনীর চরিত্রের বদলে।';
 
   @override
+  String get settingsRate => 'অ্যাপটিকে রেটিং দিন';
+
+  @override
+  String get parentGateTitle => 'অভিভাবকদের জন্য';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b কত?';
+  }
+
+  @override
   String get liveBadge => 'সরাসরি';
 
   @override

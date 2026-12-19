@@ -232,6 +232,17 @@ class AppLocalizationsSv extends AppLocalizations {
       'I partier i stället för arméernas figurer.';
 
   @override
+  String get settingsRate => 'Betygsätt appen';
+
+  @override
+  String get parentGateTitle => 'För föräldrar';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Vad är $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Live';
 
   @override

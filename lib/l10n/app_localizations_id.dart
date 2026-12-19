@@ -232,6 +232,17 @@ class AppLocalizationsId extends AppLocalizations {
   String get settingsClassicHint => 'Di partai, menggantikan tokoh pasukan.';
 
   @override
+  String get settingsRate => 'Beri nilai aplikasi';
+
+  @override
+  String get parentGateTitle => 'Untuk orang tua';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Berapa $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Langsung';
 
   @override

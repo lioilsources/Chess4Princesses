@@ -231,6 +231,17 @@ class AppLocalizationsUr extends AppLocalizations {
   String get settingsClassicHint => 'کھیلوں میں فوج کے کرداروں کی جگہ۔';
 
   @override
+  String get settingsRate => 'ایپ کو ریٹ کریں';
+
+  @override
+  String get parentGateTitle => 'والدین کے لیے';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b کتنے ہوتے ہیں؟';
+  }
+
+  @override
   String get liveBadge => 'براہِ راست';
 
   @override

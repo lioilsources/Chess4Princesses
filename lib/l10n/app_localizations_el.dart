@@ -233,6 +233,17 @@ class AppLocalizationsEl extends AppLocalizations {
       'Στις παρτίδες αντί για τους χαρακτήρες των στρατών.';
 
   @override
+  String get settingsRate => 'Αξιολόγησε την εφαρμογή';
+
+  @override
+  String get parentGateTitle => 'Για γονείς';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Πόσο κάνει $a × $b;';
+  }
+
+  @override
   String get liveBadge => 'Ζωντανά';
 
   @override

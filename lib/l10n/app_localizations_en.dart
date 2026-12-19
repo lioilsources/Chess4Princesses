@@ -231,6 +231,17 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsClassicHint => 'In games, instead of the army characters.';
 
   @override
+  String get settingsRate => 'Rate the app';
+
+  @override
+  String get parentGateTitle => 'For parents';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'What is $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Live';
 
   @override

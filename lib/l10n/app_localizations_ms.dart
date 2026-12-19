@@ -233,6 +233,17 @@ class AppLocalizationsMs extends AppLocalizations {
       'Dalam permainan, menggantikan watak tentera.';
 
   @override
+  String get settingsRate => 'Nilai aplikasi';
+
+  @override
+  String get parentGateTitle => 'Untuk ibu bapa';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Berapakah $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Langsung';
 
   @override

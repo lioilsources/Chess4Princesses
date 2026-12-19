@@ -231,6 +231,17 @@ class AppLocalizationsSl extends AppLocalizations {
   String get settingsClassicHint => 'V partijah namesto likov vojsk.';
 
   @override
+  String get settingsRate => 'Oceni aplikacijo';
+
+  @override
+  String get parentGateTitle => 'Za starše';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Koliko je $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'V živo';
 
   @override

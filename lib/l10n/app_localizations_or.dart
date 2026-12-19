@@ -229,6 +229,17 @@ class AppLocalizationsOr extends AppLocalizations {
   String get settingsClassicHint => 'ଖେଳରେ ସେନାର ଚରିତ୍ର ବଦଳରେ।';
 
   @override
+  String get settingsRate => 'ଆପ୍‌କୁ ରେଟିଂ ଦିଅନ୍ତୁ';
+
+  @override
+  String get parentGateTitle => 'ଅଭିଭାବକଙ୍କ ପାଇଁ';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b କେତେ?';
+  }
+
+  @override
   String get liveBadge => 'ସିଧାପ୍ରସାରଣ';
 
   @override

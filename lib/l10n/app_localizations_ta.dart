@@ -235,6 +235,17 @@ class AppLocalizationsTa extends AppLocalizations {
       'ஆட்டங்களில் படைகளின் பாத்திரங்களுக்குப் பதிலாக.';
 
   @override
+  String get settingsRate => 'செயலியை மதிப்பிடுங்கள்';
+
+  @override
+  String get parentGateTitle => 'பெற்றோருக்கு';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b எவ்வளவு?';
+  }
+
+  @override
   String get liveBadge => 'நேரலை';
 
   @override

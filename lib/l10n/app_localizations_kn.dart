@@ -232,6 +232,17 @@ class AppLocalizationsKn extends AppLocalizations {
   String get settingsClassicHint => 'ಆಟಗಳಲ್ಲಿ ಸೈನ್ಯದ ಪಾತ್ರಗಳ ಬದಲು.';
 
   @override
+  String get settingsRate => 'ಆ್ಯಪ್‌ಗೆ ರೇಟಿಂಗ್ ನೀಡಿ';
+
+  @override
+  String get parentGateTitle => 'ಪೋಷಕರಿಗಾಗಿ';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b ಎಷ್ಟು?';
+  }
+
+  @override
   String get liveBadge => 'ನೇರ';
 
   @override

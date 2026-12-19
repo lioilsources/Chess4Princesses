@@ -232,6 +232,17 @@ class AppLocalizationsNl extends AppLocalizations {
       'In partijen in plaats van de legerfiguren.';
 
   @override
+  String get settingsRate => 'Beoordeel de app';
+
+  @override
+  String get parentGateTitle => 'Voor ouders';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Hoeveel is $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Live';
 
   @override
