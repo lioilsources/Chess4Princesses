@@ -19,6 +19,19 @@ OPEN_SUBMISSION = {"READY_FOR_REVIEW", "WAITING_FOR_REVIEW", "IN_REVIEW", "UNRES
 LIVE = {"READY_FOR_SALE", "REPLACED_WITH_NEW_VERSION", "REMOVED_FROM_SALE", "DEVELOPER_REMOVED_FROM_SALE"}
 
 
+def set_release_notes(vid):
+    """A new version needs "What's New" in every locale; take it from fastlane metadata."""
+    for loc in asc(f"/v1/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50")["data"]:
+        locale = loc["attributes"]["locale"]
+        f = u.META / "ios" / locale / "release_notes.txt"
+        if not f.exists():
+            f = u.META / "ios" / "en-US" / "release_notes.txt"
+        asc(f"/v1/appStoreVersionLocalizations/{loc['id']}", "PATCH", {"data": {
+            "type": "appStoreVersionLocalizations", "id": loc["id"],
+            "attributes": {"whatsNew": f.read_text().strip()[:4000]}}})
+        print(f"  whatsNew {locale}")
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 2:
@@ -38,8 +51,15 @@ def main():
     pending = [v for v in asc(f"/v1/apps/{app}/appStoreVersions?filter[platform]=IOS&limit=20")["data"]
                if v["attributes"]["appStoreState"] not in LIVE]
     if not pending:
-        raise SystemExit("no version in preparation or review")
-    v = pending[0]
+        print(f"no version in preparation or review, creating {version}")
+        if dry:
+            return
+        v = asc("/v1/appStoreVersions", "POST", {"data": {
+            "type": "appStoreVersions", "attributes": {"platform": "IOS", "versionString": version},
+            "relationships": {"app": {"data": {"type": "apps", "id": app}}}}})["data"]
+        set_release_notes(v["id"])
+    else:
+        v = pending[0]
     vid = v["id"]
     print(f"version {v['attributes']['versionString']}: {v['attributes']['appStoreState']}")
     subs = [s for s in asc(f"/v1/reviewSubmissions?filter[app]={app}&filter[platform]=IOS&limit=20")["data"]
