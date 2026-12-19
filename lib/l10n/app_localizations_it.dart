@@ -233,6 +233,17 @@ class AppLocalizationsIt extends AppLocalizations {
       'Nelle partite, al posto dei personaggi degli eserciti.';
 
   @override
+  String get settingsRate => 'Valuta l\'app';
+
+  @override
+  String get parentGateTitle => 'Per i genitori';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Quanto fa $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'In diretta';
 
   @override

@@ -232,6 +232,17 @@ class AppLocalizationsHr extends AppLocalizations {
   String get settingsClassicHint => 'U partijama umjesto likova vojski.';
 
   @override
+  String get settingsRate => 'Ocijeni aplikaciju';
+
+  @override
+  String get parentGateTitle => 'Za roditelje';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Koliko je $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Uživo';
 
   @override

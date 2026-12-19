@@ -231,6 +231,17 @@ class AppLocalizationsUk extends AppLocalizations {
   String get settingsClassicHint => 'У партіях замість персонажів армій.';
 
   @override
+  String get settingsRate => 'Оцінити застосунок';
+
+  @override
+  String get parentGateTitle => 'Для батьків';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Скільки буде $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Наживо';
 
   @override

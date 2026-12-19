@@ -231,6 +231,17 @@ class AppLocalizationsTe extends AppLocalizations {
   String get settingsClassicHint => 'ఆటల్లో సైన్యాల పాత్రలకు బదులుగా.';
 
   @override
+  String get settingsRate => 'యాప్‌కు రేటింగ్ ఇవ్వండి';
+
+  @override
+  String get parentGateTitle => 'తల్లిదండ్రుల కోసం';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b ఎంత?';
+  }
+
+  @override
   String get liveBadge => 'ప్రత్యక్షం';
 
   @override

@@ -228,6 +228,17 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsClassicHint => 'しあいで ぐんたいの キャラクターの かわりに。';
 
   @override
+  String get settingsRate => 'アプリを評価する';
+
+  @override
+  String get parentGateTitle => '保護者の方へ';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b はいくつ？';
+  }
+
+  @override
   String get liveBadge => 'ライブ';
 
   @override

@@ -232,6 +232,17 @@ class AppLocalizationsTr extends AppLocalizations {
   String get settingsClassicHint => 'Oyunlarda ordu karakterlerinin yerine.';
 
   @override
+  String get settingsRate => 'Uygulamayı değerlendir';
+
+  @override
+  String get parentGateTitle => 'Ebeveynler için';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b kaç eder?';
+  }
+
+  @override
   String get liveBadge => 'Canlı';
 
   @override

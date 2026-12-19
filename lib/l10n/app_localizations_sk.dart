@@ -231,6 +231,17 @@ class AppLocalizationsSk extends AppLocalizations {
   String get settingsClassicHint => 'V partiách namiesto postáv armád.';
 
   @override
+  String get settingsRate => 'Ohodnotiť appku';
+
+  @override
+  String get parentGateTitle => 'Pre rodičov';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Koľko je $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Naživo';
 
   @override

@@ -230,6 +230,17 @@ class AppLocalizationsCs extends AppLocalizations {
   String get settingsClassicHint => 'V partiích místo postav armád.';
 
   @override
+  String get settingsRate => 'Ohodnotit appku';
+
+  @override
+  String get parentGateTitle => 'Pro rodiče';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Kolik je $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Živě';
 
   @override

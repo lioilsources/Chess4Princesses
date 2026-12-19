@@ -2,6 +2,7 @@ import 'package:cute_kid_fonts_flame/cute_kid_fonts_flame.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 
 import '../../app/content_lang.dart';
 import '../../app/providers.dart';
@@ -10,6 +11,7 @@ import '../../core/audio/sounds.dart';
 import '../../core/chess/types.dart';
 import '../../core/lessons/lesson.dart';
 import '../../core/lessons/lesson_engine.dart';
+import '../../core/liveops/liveops.dart';
 import '../../core/voice/narrator.dart';
 import '../../l10n/app_localizations.dart';
 import '../battle/battle_overlay.dart';
@@ -56,7 +58,11 @@ class _LessonViewState extends ConsumerState<_LessonView> {
 
   LessonController _newController() => LessonController(
     widget.lesson,
-    onFinished: (stars) => ref.read(progressProvider.notifier).completeLesson(widget.lesson, stars),
+    onFinished: (stars) {
+      ref.read(progressProvider.notifier).completeLesson(widget.lesson, stars);
+      // Counts towards the review rules only; a kids app never prompts the child.
+      Ol1nLiveOps.coreAction(kLessonCompleted);
+    },
     onSfx: _sounds.play,
     battles: ref.read(settingsProvider).value?.battles ?? true,
   )..addListener(_changed);

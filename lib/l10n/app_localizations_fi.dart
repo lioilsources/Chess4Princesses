@@ -230,6 +230,17 @@ class AppLocalizationsFi extends AppLocalizations {
   String get settingsClassicHint => 'Peleissä armeijoiden hahmojen sijaan.';
 
   @override
+  String get settingsRate => 'Arvioi sovellus';
+
+  @override
+  String get parentGateTitle => 'Vanhemmille';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Paljonko on $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Suorana';
 
   @override

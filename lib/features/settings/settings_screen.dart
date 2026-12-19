@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 
 import '../../app/providers.dart';
 import '../../core/settings/settings.dart';
@@ -7,8 +8,10 @@ import '../../l10n/app_localizations.dart';
 import '../board/piece_token.dart';
 import '../games/library_screens.dart';
 import '../../core/chess/types.dart';
+import 'parent_gate.dart';
 
-/// Parent settings: battles and classic pieces (Prompts/06-ZIVY_PRENOS_PLAN.md §10).
+/// Parent settings: battles and classic pieces (Prompts/06-ZIVY_PRENOS_PLAN.md §10),
+/// and "rate the app" behind the parent gate (ol1n_liveops, kids app).
 class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
 
@@ -45,6 +48,16 @@ class SettingsScreen extends ConsumerWidget {
                       secondary: const SizedBox.square(dimension: 40, child: ClassicPiece(piece: Piece(Side.white, PieceType.knight), size: 40)),
                       title: Text(l10n.settingsClassic),
                       subtitle: Text(l10n.settingsClassicHint),
+                    ),
+                  ),
+                  Card(
+                    child: ListTile(
+                      key: const ValueKey('settings.rate'),
+                      leading: const Icon(Icons.star_rounded, size: 36, color: Color(0xFFFFC107)),
+                      title: Text(l10n.settingsRate),
+                      onTap: () async {
+                        if (await showParentGate(context)) await Ol1nLiveOps.review.openStorePage();
+                      },
                     ),
                   ),
                 ],

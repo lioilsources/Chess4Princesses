@@ -228,6 +228,17 @@ class AppLocalizationsHe extends AppLocalizations {
   String get settingsClassicHint => 'במשחקים במקום דמויות הצבאות.';
 
   @override
+  String get settingsRate => 'דרגו את האפליקציה';
+
+  @override
+  String get parentGateTitle => 'להורים';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'כמה זה $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'שידור חי';
 
   @override

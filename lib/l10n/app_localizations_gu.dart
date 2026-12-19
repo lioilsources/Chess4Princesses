@@ -232,6 +232,17 @@ class AppLocalizationsGu extends AppLocalizations {
   String get settingsClassicHint => 'રમતોમાં સેનાનાં પાત્રોને બદલે.';
 
   @override
+  String get settingsRate => 'એપને રેટ કરો';
+
+  @override
+  String get parentGateTitle => 'માતા-પિતા માટે';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b કેટલા થાય?';
+  }
+
+  @override
   String get liveBadge => 'લાઇવ';
 
   @override

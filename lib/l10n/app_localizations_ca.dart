@@ -232,6 +232,17 @@ class AppLocalizationsCa extends AppLocalizations {
       'A les partides, en lloc dels personatges dels exèrcits.';
 
   @override
+  String get settingsRate => 'Valora l\'app';
+
+  @override
+  String get parentGateTitle => 'Per als pares';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Quant fa $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'En directe';
 
   @override

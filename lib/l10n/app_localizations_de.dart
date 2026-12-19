@@ -233,6 +233,17 @@ class AppLocalizationsDe extends AppLocalizations {
   String get settingsClassicHint => 'In Partien statt der Armeefiguren.';
 
   @override
+  String get settingsRate => 'App bewerten';
+
+  @override
+  String get parentGateTitle => 'Für Eltern';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Wie viel ist $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Live';
 
   @override

@@ -233,6 +233,17 @@ class AppLocalizationsFr extends AppLocalizations {
       'Dans les parties, à la place des personnages des armées.';
 
   @override
+  String get settingsRate => 'Noter l\'appli';
+
+  @override
+  String get parentGateTitle => 'Pour les parents';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Combien font $a × $b ?';
+  }
+
+  @override
   String get liveBadge => 'En direct';
 
   @override

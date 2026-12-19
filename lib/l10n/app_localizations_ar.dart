@@ -230,6 +230,17 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsClassicHint => 'في المباريات بدلًا من شخصيات الجيوش.';
 
   @override
+  String get settingsRate => 'قيّم التطبيق';
+
+  @override
+  String get parentGateTitle => 'للوالدين';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'كم يساوي $a × $b؟';
+  }
+
+  @override
   String get liveBadge => 'مباشر';
 
   @override

@@ -232,6 +232,17 @@ class AppLocalizationsRo extends AppLocalizations {
       'În partide, în locul personajelor armatelor.';
 
   @override
+  String get settingsRate => 'Evaluează aplicația';
+
+  @override
+  String get parentGateTitle => 'Pentru părinți';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Cât fac $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'În direct';
 
   @override

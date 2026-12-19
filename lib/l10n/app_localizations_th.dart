@@ -230,6 +230,17 @@ class AppLocalizationsTh extends AppLocalizations {
   String get settingsClassicHint => 'ในเกมแทนตัวละครของกองทัพ';
 
   @override
+  String get settingsRate => 'ให้คะแนนแอป';
+
+  @override
+  String get parentGateTitle => 'สำหรับผู้ปกครอง';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b เท่ากับเท่าไร';
+  }
+
+  @override
   String get liveBadge => 'สด';
 
   @override

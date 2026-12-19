@@ -231,6 +231,17 @@ class AppLocalizationsRu extends AppLocalizations {
   String get settingsClassicHint => 'В партиях вместо персонажей армий.';
 
   @override
+  String get settingsRate => 'Оценить приложение';
+
+  @override
+  String get parentGateTitle => 'Для родителей';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Сколько будет $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Прямой эфир';
 
   @override

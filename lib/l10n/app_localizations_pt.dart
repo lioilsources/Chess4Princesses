@@ -233,6 +233,17 @@ class AppLocalizationsPt extends AppLocalizations {
       'Nas partidas, em vez das personagens dos exércitos.';
 
   @override
+  String get settingsRate => 'Avaliar o app';
+
+  @override
+  String get parentGateTitle => 'Para os pais';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Quanto é $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Em direto';
 
   @override
@@ -511,6 +522,17 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
   @override
   String get settingsClassicHint =>
       'Nas partidas, no lugar dos personagens dos exércitos.';
+
+  @override
+  String get settingsRate => 'Avaliar o app';
+
+  @override
+  String get parentGateTitle => 'Para os pais';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Quanto é $a × $b?';
+  }
 
   @override
   String get liveBadge => 'Ao vivo';
@@ -792,6 +814,17 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
   @override
   String get settingsClassicHint =>
       'Nas partidas, em vez das personagens dos exércitos.';
+
+  @override
+  String get settingsRate => 'Avaliar a app';
+
+  @override
+  String get parentGateTitle => 'Para os pais';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Quanto é $a × $b?';
+  }
 
   @override
   String get liveBadge => 'Em direto';

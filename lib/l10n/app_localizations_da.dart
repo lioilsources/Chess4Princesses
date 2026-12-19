@@ -232,6 +232,17 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsClassicHint => 'I partier i stedet for hærenes figurer.';
 
   @override
+  String get settingsRate => 'Bedøm appen';
+
+  @override
+  String get parentGateTitle => 'For forældre';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Hvad er $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Live';
 
   @override

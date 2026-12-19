@@ -231,6 +231,17 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsClassicHint => 'खेलों में सेना के पात्रों की जगह।';
 
   @override
+  String get settingsRate => 'ऐप को रेटिंग दें';
+
+  @override
+  String get parentGateTitle => 'माता-पिता के लिए';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return '$a × $b कितना होता है?';
+  }
+
+  @override
   String get liveBadge => 'लाइव';
 
   @override

@@ -233,6 +233,17 @@ class AppLocalizationsHu extends AppLocalizations {
       'A játszmákban a seregek szereplői helyett.';
 
   @override
+  String get settingsRate => 'Értékeld az appot';
+
+  @override
+  String get parentGateTitle => 'Szülőknek';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Mennyi $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Élő';
 
   @override

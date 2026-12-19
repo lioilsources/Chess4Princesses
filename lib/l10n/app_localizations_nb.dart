@@ -232,6 +232,17 @@ class AppLocalizationsNb extends AppLocalizations {
   String get settingsClassicHint => 'I partier i stedet for hærenes figurer.';
 
   @override
+  String get settingsRate => 'Vurder appen';
+
+  @override
+  String get parentGateTitle => 'For foreldre';
+
+  @override
+  String parentGateAsk(int a, int b) {
+    return 'Hva er $a × $b?';
+  }
+
+  @override
   String get liveBadge => 'Direkte';
 
   @override
