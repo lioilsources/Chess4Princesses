@@ -233,6 +233,13 @@ class AppLocalizationsTh extends AppLocalizations {
   String get settingsRate => 'ให้คะแนนแอป';
 
   @override
+  String get settingsStats => 'สถิติแบบไม่ระบุตัวตน';
+
+  @override
+  String get settingsStatsHint =>
+      'บทเรียนและหน้าจอใดที่ถูกใช้ ไม่มีสิ่งใดที่ระบุตัวคุณ ช่วยปรับปรุงแอป';
+
+  @override
   String get parentGateTitle => 'สำหรับผู้ปกครอง';
 
   @override

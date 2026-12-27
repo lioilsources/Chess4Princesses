@@ -2,6 +2,7 @@ import 'package:cute_kid_fonts_flame/cute_kid_fonts_flame.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../../app/content_lang.dart';
 import '../../app/providers.dart';
@@ -69,7 +70,10 @@ class _ArmyScreenState extends ConsumerState<ArmyScreen> {
                             mine: _mine,
                             lang: lang,
                             selected: current == a.id,
-                            onTap: () => _mine ? notifier.chooseArmies(mine: a.id) : notifier.chooseArmies(rival: a.id),
+                            onTap: () {
+                              Telemetry.feature('army_pick');
+                              _mine ? notifier.chooseArmies(mine: a.id) : notifier.chooseArmies(rival: a.id);
+                            },
                           ),
                       ],
                     ),

@@ -21,10 +21,10 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 22, 2026 · <a href="#cs">Česky níže</a></p>
+  <p class="updated">Last updated: December 27, 2026 · <a href="#cs">Česky níže</a></p>
 
   <h2>Overview</h2>
-  <p>Princess Chess (Šachové království, <code>com.ol1n.princesschess</code>) is a chess app for young children by Oldřich Vořechovský (ol1n). It has <strong>no accounts, no ads, no in-app purchases, no analytics and no tracking SDKs</strong>. It does not collect personal data and does not share or sell anything.</p>
+  <p>Princess Chess (Šachové království, <code>com.ol1n.princesschess</code>) is a chess app for parents and their young children by Oldřich Vořechovský (ol1n). It has <strong>no accounts, no ads, no in-app purchases and no third-party analytics or tracking SDKs</strong>. It does not collect personal data and does not share or sell anything. To learn which lessons are hard and where players stop, it sends <strong>anonymous usage statistics</strong>, described below, which you can turn off at any time.</p>
 
   <h2>What stays on the device</h2>
   <p>The app stores only on the device itself:</p>
@@ -33,19 +33,28 @@
     <li>the chosen armies and app settings,</li>
     <li>a copy of the last downloaded live games (only if live games are switched on, see below).</li>
   </ul>
-  <p>None of this is sent anywhere. Deleting the app deletes it all.</p>
+  <p>None of this is sent anywhere. Deleting the app deletes it all. The statistics keep a few small values there too (the on/off switch, the day measuring began, a session counter and the records not sent yet), from which the bands below are worked out on the device.</p>
+
+  <h2>Anonymous usage statistics</h2>
+  <p><strong>What is sent.</strong> Short records of moments in the app: the app was opened or went to the background, which screen was shown (map, module, lesson, armies, battle, hall of famous games and its shelves, a famous game, live games, settings) and for how many seconds, a lesson started or ended (the module and lesson number, whether it was played before, how it ended, the stars, how many tasks were done and the seconds spent), a famous or live game started and whether it was watched to the end, the first finished lesson, the first time in a session a setting or part of the app was used (battles off, classic pieces, choosing an army, live games on, the chronicle view), a finished lesson for the rating rules, and that “Rate the app” was opened. Each record also carries the app version, the platform (iOS or Android), the app language and two coarse bands: roughly how many times the app has been used on this device (1, 2, 3–5, 6–10, 11+) and roughly how many days ago measuring began (0, 1, 2–6, 7–29, 30+). The record that the app was opened also says whether it is the first one on this device that day, week or month and, once a day, the calendar week in which measuring began on the device and how many days ago that was. The full list is published in the app's source repository (<code>docs/telemetry.md</code>).</p>
+  <p><strong>Why.</strong> To see whether new players reach their first finished lesson, which lessons are too hard, whether famous games are watched and when players stop, so the app can be improved.</p>
+  <p><strong>No identifiers.</strong> The statistics contain no name, no email, no text of any kind, no account, no device or advertising identifier, no device model and nothing about the child. Each session gets a random number that exists only while the app runs, so two sessions cannot be linked to each other or to you. The statistics are not used for advertising or tracking and are not sold.</p>
+  <p><strong>Who receives them, and where.</strong> The statistics are received and stored by the developer on its own server in the EU (Czech Republic). Nobody else receives them. Sending them, like any internet connection, shows the server your IP address; it is not stored or logged. The server keeps only the country the connection comes from (no city, region or coordinates) with each record.</p>
+  <p><strong>How long.</strong> Statistics are kept for 12 months and then deleted. Only aggregate counts with no session number are kept longer. Because they cannot be linked to you, they cannot be found or deleted on request.</p>
+  <p><strong>Offline.</strong> The app works fully offline. Without a connection, up to 500 recent records wait on the device and are sent later; older ones are discarded.</p>
+  <p><strong>How to turn them off.</strong> Open Settings (the gear on the map) and switch <em>Anonymous statistics</em> off (the label is translated into your language). This takes effect immediately: records waiting on the device are deleted and nothing more is sent until you turn it back on.</p>
 
   <h2>Live games (off by default)</h2>
   <p>Lessons, voices, sounds and famous games are all inside the app and work offline. The only feature that uses the internet is <em>live games</em>: replays of chess tournaments that are being played right now. It is <strong>off by default</strong> and must be switched on in the hall of famous games.</p>
   <p>When it is on, the app downloads the list of current tournaments, their moves and clock times from the developer's server <code>feed.ol1n.com</code>, about every 10 seconds while a live game is open on screen and never in the background. When the adviser is opened, the app also sends the position on the board (chess notation only) to get suggested moves. The request carries no account, no device or advertising identifier, no cookies and nothing about the child. The game data itself comes from public broadcasts on lichess.org; the app never contacts lichess.org directly.</p>
   <p>The server runs on Cloudflare. As with any internet connection, the device's IP address is visible to Cloudflare to deliver the answer. The developer's server does not store IP addresses or request headers; it keeps only error logs with the requested path.</p>
-  <p>Switching live games off stops all network requests.</p>
+  <p>Switching live games off stops all requests to this server. The anonymous statistics above are separate and have their own switch.</p>
 
   <h2>Children</h2>
-  <p>The app is made for children. It collects no personal information from them, shows no ads and contains no links to purchases or social networks.</p>
+  <p>The app is meant to be used by a parent together with a child. It collects no personal information about anyone, shows no ads and contains no purchases or links to social networks; the store page for rating opens only after a question for parents.</p>
 
   <h2>Changes</h2>
-  <p>If the app ever starts sending any other data, this page will be updated first, with a new date at the top.</p>
+  <p>If the app ever starts sending any other data, this page will be updated first, with a new date at the top. December 27, 2026: anonymous usage statistics added.</p>
 
   <h2>Contact</h2>
   <div class="box">Oldřich Vořechovský (ol1n)<br><a href="mailto:business@olin.now">business@olin.now</a></div>
@@ -54,10 +63,10 @@
 
   <div lang="cs">
   <h1>Zásady ochrany soukromí</h1>
-  <p class="updated">Aktualizováno 22. listopadu 2026</p>
+  <p class="updated">Aktualizováno 27. prosince 2026</p>
 
   <h2>Přehled</h2>
-  <p>Šachové království (Princess Chess, <code>com.ol1n.princesschess</code>) je šachová appka pro malé děti od Oldřicha Vořechovského (ol1n). <strong>Nemá účty, reklamy, nákupy v aplikaci, analytiku ani sledovací SDK.</strong> Nesbírá osobní údaje a nic nikomu nepředává ani neprodává.</p>
+  <p>Šachové království (Princess Chess, <code>com.ol1n.princesschess</code>) je šachová appka pro rodiče a jejich malé děti od Oldřicha Vořechovského (ol1n). <strong>Nemá účty, reklamy, nákupy v aplikaci ani analytická či sledovací SDK třetích stran.</strong> Nesbírá osobní údaje a nic nikomu nepředává ani neprodává. Aby bylo vidět, které lekce jsou těžké a kde hráči přestávají, posílá <strong>anonymní statistiky používání</strong> popsané níže, které můžete kdykoli vypnout.</p>
 
   <h2>Co zůstává v zařízení</h2>
   <p>Appka ukládá jen do samotného zařízení:</p>
@@ -66,19 +75,28 @@
     <li>vybrané armády a nastavení,</li>
     <li>kopii naposledy stažených živých partií (jen když jsou živé partie zapnuté, viz níže).</li>
   </ul>
-  <p>Nic z toho se nikam neposílá. Smazáním appky se smaže všechno.</p>
+  <p>Nic z toho se nikam neposílá. Smazáním appky se smaže všechno. Statistiky si tam drží i pár malých hodnot (vypínač, den začátku měření, počítadlo relací a dosud neodeslané záznamy), ze kterých se pásma popsaná níže spočítají přímo v zařízení.</p>
+
+  <h2>Anonymní statistiky používání</h2>
+  <p><strong>Co se posílá.</strong> Krátké záznamy o okamžicích v appce: appka se otevřela nebo odešla na pozadí, která obrazovka se ukázala (mapa, modul, lekce, armády, bitva, síň slavných partií a její police, slavná partie, živé partie, nastavení) a na kolik sekund, lekce začala nebo skončila (číslo modulu a lekce, jestli už byla hraná, jak skončila, hvězdičky, kolik úkolů se splnilo a kolik sekund trvala), slavná nebo živá partie začala a jestli se dokoukala do konce, první dokončená lekce, první použití nastavení nebo části appky v relaci (vypnuté bitvy, klasické figurky, výběr armády, zapnuté živé partie, kronika), dokončená lekce pro pravidla hodnocení a otevření „Ohodnotit appku“. Každý záznam nese i verzi appky, platformu (iOS nebo Android), jazyk appky a dvě hrubá pásma: zhruba kolikrát se appka na tomto zařízení používala (1, 2, 3–5, 6–10, 11+) a zhruba před kolika dny měření začalo (0, 1, 2–6, 7–29, 30+). Záznam o otevření appky navíc říká, jestli je to první otevření na zařízení v daném dni, týdnu nebo měsíci, a jednou denně kalendářní týden, kdy na zařízení měření začalo, a kolik dní od té doby uběhlo. Úplný seznam je zveřejněný ve zdrojovém repozitáři appky (<code>docs/telemetry.md</code>).</p>
+  <p><strong>Proč.</strong> Abychom viděli, jestli noví hráči dojdou k první dokončené lekci, které lekce jsou moc těžké, jestli se slavné partie dívají a kdy hráči přestávají, a mohli appku zlepšit.</p>
+  <p><strong>Žádné identifikátory.</strong> Statistiky neobsahují jméno, e-mail, žádný text, účet, identifikátor zařízení ani reklamní identifikátor, model zařízení ani nic o dítěti. Každá relace dostane náhodné číslo, které existuje jen po dobu běhu appky, takže dvě relace nejde spojit spolu ani s vámi. Statistiky se nepoužívají k reklamě ani ke sledování a neprodávají se.</p>
+  <p><strong>Kdo je dostává a kde.</strong> Statistiky přijímá a ukládá provozovatel na vlastním serveru v EU (Česká republika). Nikdo jiný je nedostává. Při odeslání, jako u každého připojení k internetu, server vidí IP adresu; neukládá se ani nezapisuje do logů. Server si ke každému záznamu ponechá jen zemi, ze které spojení přišlo (žádné město, kraj ani souřadnice).</p>
+  <p><strong>Jak dlouho.</strong> Statistiky se uchovávají 12 měsíců a pak se mažou. Déle zůstávají jen souhrnné počty bez čísla relace. Protože je nejde spojit s vámi, nejde je ani dohledat a smazat na žádost.</p>
+  <p><strong>Bez internetu.</strong> Appka funguje úplně bez internetu. Bez připojení čeká v zařízení až 500 posledních záznamů a odešlou se později; starší se zahodí.</p>
+  <p><strong>Jak je vypnout.</strong> Otevřete Nastavení (ozubené kolo na mapě) a vypněte <em>Anonymní statistiky</em>. Platí to okamžitě: záznamy čekající v zařízení se smažou a nic dalšího se neposílá, dokud je znovu nezapnete.</p>
 
   <h2>Živé partie (výchozí stav: vypnuto)</h2>
   <p>Lekce, hlasy, zvuky i slavné partie jsou přímo v appce a fungují bez internetu. Internet používá jen funkce <em>živé partie</em>: přehrávání šachových turnajů, které se právě hrají. Je <strong>ve výchozím stavu vypnutá</strong> a zapíná se v síni slavných partií.</p>
   <p>Když je zapnutá, appka stahuje seznam probíhajících turnajů, jejich tahy a časy na hodinách ze serveru provozovatele <code>feed.ol1n.com</code>, zhruba každých 10 sekund, jen když je živá partie otevřená na obrazovce, nikdy na pozadí. Když se otevře rádce, appka pošle i pozici na šachovnici (jen šachový zápis), aby dostala návrhy tahů. Požadavek neobsahuje žádný účet, identifikátor zařízení ani reklamní identifikátor, žádné cookies a nic o dítěti. Samotné partie pocházejí z veřejných přenosů na lichess.org; appka se na lichess.org nikdy nepřipojuje napřímo.</p>
   <p>Server běží na Cloudflare. Jako u každého připojení k internetu vidí Cloudflare IP adresu zařízení, aby mohl odpověď doručit. Server provozovatele IP adresy ani hlavičky požadavků neukládá; uchovává jen záznamy o chybách s požadovanou cestou.</p>
-  <p>Vypnutím živých partií přestanou veškeré síťové požadavky.</p>
+  <p>Vypnutím živých partií přestanou všechny požadavky na tento server. Anonymní statistiky výše jsou samostatné a mají vlastní vypínač.</p>
 
   <h2>Děti</h2>
-  <p>Appka je určená dětem. Nesbírá od nich žádné osobní údaje, nezobrazuje reklamy a neobsahuje odkazy na nákupy ani sociální sítě.</p>
+  <p>Appku má používat rodič společně s dítětem. Nesbírá o nikom žádné osobní údaje, nezobrazuje reklamy a neobsahuje nákupy ani odkazy na sociální sítě; stránka obchodu pro hodnocení se otevře až po otázce pro rodiče.</p>
 
   <h2>Změny</h2>
-  <p>Kdyby appka někdy začala posílat jiná data, tahle stránka se nejdřív aktualizuje a nahoře bude nové datum.</p>
+  <p>Kdyby appka někdy začala posílat jiná data, tahle stránka se nejdřív aktualizuje a nahoře bude nové datum. 27. prosince 2026: přibyly anonymní statistiky používání.</p>
 
   <h2>Kontakt</h2>
   <div class="box">Oldřich Vořechovský (ol1n)<br><a href="mailto:business@olin.now">business@olin.now</a></div>

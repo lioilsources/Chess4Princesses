@@ -68,6 +68,8 @@
   "settingsClassic": "Klasične šahovske figure",
   "settingsClassicHint": "U partijama umjesto likova vojski.",
   "settingsRate": "Ocijeni aplikaciju",
+  "settingsStats": "Anonimna statistika",
+  "settingsStatsHint": "Koje se lekcije i zasloni koriste, ništa što vas identificira. Pomaže poboljšati aplikaciju.",
   "parentGateTitle": "Za roditelje",
   "parentGateAsk": "Koliko je {a} × {b}?",
   "liveBadge": "Uživo",

@@ -232,6 +232,13 @@ class AppLocalizationsOr extends AppLocalizations {
   String get settingsRate => 'ଆପ୍‌କୁ ରେଟିଂ ଦିଅନ୍ତୁ';
 
   @override
+  String get settingsStats => 'ଅଜ୍ଞାତ ପରିସଂଖ୍ୟାନ';
+
+  @override
+  String get settingsStatsHint =>
+      'କେଉଁ ପାଠ ଓ ସ୍କ୍ରିନ ବ୍ୟବହୃତ ହୁଏ, ଆପଣଙ୍କୁ ଚିହ୍ନଟ କରୁଥିବା କିଛି ନୁହେଁ। ଆପ୍‌କୁ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରେ।';
+
+  @override
   String get parentGateTitle => 'ଅଭିଭାବକଙ୍କ ପାଇଁ';
 
   @override

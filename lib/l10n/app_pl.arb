@@ -68,6 +68,8 @@
   "settingsClassic": "Klasyczne figury szachowe",
   "settingsClassicHint": "W partiach zamiast postaci armii.",
   "settingsRate": "Oceń aplikację",
+  "settingsStats": "Anonimowe statystyki",
+  "settingsStatsHint": "Które lekcje i ekrany są używane, nic, co by cię identyfikowało. Pomaga ulepszać aplikację.",
   "parentGateTitle": "Dla rodziców",
   "parentGateAsk": "Ile to jest {a} × {b}?",
   "liveBadge": "Na żywo",

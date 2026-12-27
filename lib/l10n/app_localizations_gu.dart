@@ -235,6 +235,13 @@ class AppLocalizationsGu extends AppLocalizations {
   String get settingsRate => 'એપને રેટ કરો';
 
   @override
+  String get settingsStats => 'અનામી આંકડા';
+
+  @override
+  String get settingsStatsHint =>
+      'કયા પાઠ અને સ્ક્રીન વપરાય છે, તમારી ઓળખ આપે એવું કંઈ નહીં. એપ સુધારવામાં મદદ કરે છે.';
+
+  @override
   String get parentGateTitle => 'માતા-પિતા માટે';
 
   @override

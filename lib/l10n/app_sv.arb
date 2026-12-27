@@ -68,6 +68,8 @@
   "settingsClassic": "Klassiska schackpjäser",
   "settingsClassicHint": "I partier i stället för arméernas figurer.",
   "settingsRate": "Betygsätt appen",
+  "settingsStats": "Anonym statistik",
+  "settingsStatsHint": "Vilka lektioner och skärmar som används, inget som identifierar dig. Hjälper till att förbättra appen.",
   "parentGateTitle": "För föräldrar",
   "parentGateAsk": "Vad är {a} × {b}?",
   "liveBadge": "Live",

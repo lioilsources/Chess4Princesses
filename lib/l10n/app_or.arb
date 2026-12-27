@@ -68,6 +68,8 @@
   "settingsClassic": "କ୍ଲାସିକ୍ ଚେସ୍ ଘୋଟି",
   "settingsClassicHint": "ଖେଳରେ ସେନାର ଚରିତ୍ର ବଦଳରେ।",
   "settingsRate": "ଆପ୍‌କୁ ରେଟିଂ ଦିଅନ୍ତୁ",
+  "settingsStats": "ଅଜ୍ଞାତ ପରିସଂଖ୍ୟାନ",
+  "settingsStatsHint": "କେଉଁ ପାଠ ଓ ସ୍କ୍ରିନ ବ୍ୟବହୃତ ହୁଏ, ଆପଣଙ୍କୁ ଚିହ୍ନଟ କରୁଥିବା କିଛି ନୁହେଁ। ଆପ୍‌କୁ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରେ।",
   "parentGateTitle": "ଅଭିଭାବକଙ୍କ ପାଇଁ",
   "parentGateAsk": "{a} × {b} କେତେ?",
   "liveBadge": "ସିଧାପ୍ରସାରଣ",

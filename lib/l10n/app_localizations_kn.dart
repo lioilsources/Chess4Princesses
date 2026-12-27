@@ -235,6 +235,13 @@ class AppLocalizationsKn extends AppLocalizations {
   String get settingsRate => 'ಆ್ಯಪ್‌ಗೆ ರೇಟಿಂಗ್ ನೀಡಿ';
 
   @override
+  String get settingsStats => 'ಅನಾಮಧೇಯ ಅಂಕಿಅಂಶಗಳು';
+
+  @override
+  String get settingsStatsHint =>
+      'ಯಾವ ಪಾಠಗಳು ಮತ್ತು ಪರದೆಗಳು ಬಳಕೆಯಾಗುತ್ತವೆ, ನಿಮ್ಮನ್ನು ಗುರುತಿಸುವ ಏನೂ ಇಲ್ಲ. ಆ್ಯಪ್ ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.';
+
+  @override
   String get parentGateTitle => 'ಪೋಷಕರಿಗಾಗಿ';
 
   @override

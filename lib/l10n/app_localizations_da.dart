@@ -235,6 +235,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get settingsRate => 'Bedøm appen';
 
   @override
+  String get settingsStats => 'Anonym statistik';
+
+  @override
+  String get settingsStatsHint =>
+      'Hvilke lektioner og skærme der bruges, intet der identificerer dig. Hjælper med at forbedre appen.';
+
+  @override
   String get parentGateTitle => 'For forældre';
 
   @override

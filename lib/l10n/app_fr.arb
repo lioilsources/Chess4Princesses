@@ -68,6 +68,8 @@
   "settingsClassic": "Pièces d'échecs classiques",
   "settingsClassicHint": "Dans les parties, à la place des personnages des armées.",
   "settingsRate": "Noter l'appli",
+  "settingsStats": "Statistiques anonymes",
+  "settingsStatsHint": "Quelles leçons et quels écrans sont utilisés, rien qui vous identifie. Aide à améliorer l'app.",
   "parentGateTitle": "Pour les parents",
   "parentGateAsk": "Combien font {a} × {b} ?",
   "liveBadge": "En direct",

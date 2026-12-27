@@ -235,6 +235,13 @@ class AppLocalizationsPa extends AppLocalizations {
   String get settingsRate => 'ਐਪ ਨੂੰ ਰੇਟਿੰਗ ਦਿਓ';
 
   @override
+  String get settingsStats => 'ਗੁਮਨਾਮ ਅੰਕੜੇ';
+
+  @override
+  String get settingsStatsHint =>
+      'ਕਿਹੜੇ ਪਾਠ ਅਤੇ ਸਕ੍ਰੀਨਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤੁਹਾਡੀ ਪਛਾਣ ਦੱਸਣ ਵਾਲਾ ਕੁਝ ਨਹੀਂ। ਐਪ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।';
+
+  @override
   String get parentGateTitle => 'ਮਾਪਿਆਂ ਲਈ';
 
   @override

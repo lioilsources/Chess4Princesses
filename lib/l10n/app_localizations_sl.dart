@@ -234,6 +234,13 @@ class AppLocalizationsSl extends AppLocalizations {
   String get settingsRate => 'Oceni aplikacijo';
 
   @override
+  String get settingsStats => 'Anonimna statistika';
+
+  @override
+  String get settingsStatsHint =>
+      'Katere lekcije in zasloni se uporabljajo, nič, kar bi vas identificiralo. Pomaga izboljšati aplikacijo.';
+
+  @override
   String get parentGateTitle => 'Za starše';
 
   @override

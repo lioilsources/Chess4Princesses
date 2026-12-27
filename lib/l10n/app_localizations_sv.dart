@@ -235,6 +235,13 @@ class AppLocalizationsSv extends AppLocalizations {
   String get settingsRate => 'Betygsätt appen';
 
   @override
+  String get settingsStats => 'Anonym statistik';
+
+  @override
+  String get settingsStatsHint =>
+      'Vilka lektioner och skärmar som används, inget som identifierar dig. Hjälper till att förbättra appen.';
+
+  @override
   String get parentGateTitle => 'För föräldrar';
 
   @override

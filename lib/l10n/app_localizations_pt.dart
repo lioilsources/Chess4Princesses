@@ -236,6 +236,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get settingsRate => 'Avaliar o app';
 
   @override
+  String get settingsStats => 'Estatísticas anónimas';
+
+  @override
+  String get settingsStatsHint =>
+      'Que lições e ecrãs são usados, nada que o identifique. Ajuda a melhorar a app.';
+
+  @override
   String get parentGateTitle => 'Para os pais';
 
   @override
@@ -525,6 +532,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get settingsRate => 'Avaliar o app';
+
+  @override
+  String get settingsStats => 'Estatísticas anônimas';
+
+  @override
+  String get settingsStatsHint =>
+      'Quais lições e telas são usadas, nada que identifique você. Ajuda a melhorar o app.';
 
   @override
   String get parentGateTitle => 'Para os pais';
@@ -817,6 +831,13 @@ class AppLocalizationsPtPt extends AppLocalizationsPt {
 
   @override
   String get settingsRate => 'Avaliar a app';
+
+  @override
+  String get settingsStats => 'Estatísticas anónimas';
+
+  @override
+  String get settingsStatsHint =>
+      'Que lições e ecrãs são usados, nada que o identifique. Ajuda a melhorar a app.';
 
   @override
   String get parentGateTitle => 'Para os pais';

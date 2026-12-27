@@ -2,6 +2,7 @@ import 'package:cute_kid_fonts_flame/cute_kid_fonts_flame.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../../app/content_lang.dart';
 import '../../app/providers.dart';
@@ -10,6 +11,7 @@ import '../../core/audio/sounds.dart';
 import '../../core/chess/types.dart';
 import '../../core/games/game_record.dart';
 import '../../core/settings/settings.dart';
+import '../../core/telemetry/telemetry.dart';
 import '../../core/voice/narrator.dart';
 import '../../l10n/app_localizations.dart';
 import '../battle/battle_overlay.dart';
@@ -66,6 +68,7 @@ class _ReplayViewState extends ConsumerState<ReplayView> {
 
   /// The sticker for this game is already given.
   bool _stuck = false;
+  final _telemetry = WatchTelemetry('library')..started();
 
   @override
   void initState() {
@@ -81,6 +84,7 @@ class _ReplayViewState extends ConsumerState<ReplayView> {
   void dispose() {
     _narrator?.stop();
     _sounds.music(Music.map);
+    _telemetry.left();
     c.dispose();
     super.dispose();
   }
@@ -89,6 +93,7 @@ class _ReplayViewState extends ConsumerState<ReplayView> {
     setState(() {});
     if (c.atEnd && !_stuck) {
       _stuck = true;
+      _telemetry.watched();
       ref.read(progressProvider.notifier).watchGame(widget.record.id);
     }
     if (c.lineTick != _lineHeard) {
@@ -130,7 +135,10 @@ class _ReplayViewState extends ConsumerState<ReplayView> {
                     isSelected: c.chronicle,
                     icon: const Icon(Icons.menu_book_outlined),
                     selectedIcon: const Icon(Icons.menu_book_rounded),
-                    onPressed: () => c.setChronicle(!c.chronicle),
+                    onPressed: () {
+              if (!c.chronicle) Telemetry.feature('chronicle');
+              c.setChronicle(!c.chronicle);
+            },
                   ),
                 ],
               ),

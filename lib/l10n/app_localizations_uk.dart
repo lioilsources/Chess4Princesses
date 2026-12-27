@@ -234,6 +234,13 @@ class AppLocalizationsUk extends AppLocalizations {
   String get settingsRate => 'Оцінити застосунок';
 
   @override
+  String get settingsStats => 'Анонімна статистика';
+
+  @override
+  String get settingsStatsHint =>
+      'Які уроки й екрани використовуються, нічого, що вас ідентифікує. Допомагає покращити застосунок.';
+
+  @override
   String get parentGateTitle => 'Для батьків';
 
   @override

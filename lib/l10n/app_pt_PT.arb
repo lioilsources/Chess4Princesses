@@ -68,6 +68,8 @@
   "settingsClassic": "Peças de xadrez clássicas",
   "settingsClassicHint": "Nas partidas, em vez das personagens dos exércitos.",
   "settingsRate": "Avaliar a app",
+  "settingsStats": "Estatísticas anónimas",
+  "settingsStatsHint": "Que lições e ecrãs são usados, nada que o identifique. Ajuda a melhorar a app.",
   "parentGateTitle": "Para os pais",
   "parentGateAsk": "Quanto é {a} × {b}?",
   "liveBadge": "Em direto",

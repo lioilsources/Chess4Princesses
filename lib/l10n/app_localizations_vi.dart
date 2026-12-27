@@ -235,6 +235,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get settingsRate => 'Đánh giá ứng dụng';
 
   @override
+  String get settingsStats => 'Thống kê ẩn danh';
+
+  @override
+  String get settingsStatsHint =>
+      'Bài học và màn hình nào được dùng, không có gì nhận dạng bạn. Giúp cải thiện ứng dụng.';
+
+  @override
   String get parentGateTitle => 'Dành cho phụ huynh';
 
   @override

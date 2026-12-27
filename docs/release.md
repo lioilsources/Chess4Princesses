@@ -29,6 +29,20 @@ bw list items --pretty > ~/.bw_cache.json
 ```
 Script nastaví iOS certifikát, ASC API klíč, profil, Android keystore a Firebase.
 
+Anonymní statistiky (`docs/telemetry.md`) potřebují secrets `TELEMETRY_KEY` a `TELEMETRY_HOST`
+(nastavuje Distribution, hodnoty nikdy do repa). Bez nich je build tichý: nic neměří ani
+neposílá a vypínač v Nastavení se neukáže.
+
+## Formuláře obchodů (od vydání se statistikami)
+Podle `stores/formulare.md`, profil `game` s telemetrií. Štítek se mění ve **stejném
+vydání**, které statistiky poprvé posílá; vydání bez nich mají „Data Not Collected“.
+
+- App Store Connect → App Privacy: **Usage Data** (Product Interaction) a **Diagnostics**
+  (Other Diagnostic Data), účel Analytics, **nepropojené s identitou**, **nesledování**
+  (Tracking: No), šifrováno při přenosu, smazat nejde (anonymní).
+- Kids kategorie: **ne** (od 27. 12. 2026 appka není dětská, kategorie Education, věk 4+).
+- Google Play: `docs/play_console.md` §3 (cílová skupina 13+) a §4 (Data safety).
+
 ## Vydání
 ```sh
 git fetch --tags

@@ -234,6 +234,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get settingsRate => 'Rate the app';
 
   @override
+  String get settingsStats => 'Anonymous statistics';
+
+  @override
+  String get settingsStatsHint =>
+      'Which lessons and screens are used, nothing that identifies you. Helps improve the app.';
+
+  @override
   String get parentGateTitle => 'For parents';
 
   @override

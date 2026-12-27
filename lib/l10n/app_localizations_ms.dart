@@ -236,6 +236,13 @@ class AppLocalizationsMs extends AppLocalizations {
   String get settingsRate => 'Nilai aplikasi';
 
   @override
+  String get settingsStats => 'Statistik tanpa nama';
+
+  @override
+  String get settingsStatsHint =>
+      'Pelajaran dan skrin mana yang digunakan, tiada apa-apa yang mengenal pasti anda. Membantu menambah baik apl.';
+
+  @override
   String get parentGateTitle => 'Untuk ibu bapa';
 
   @override

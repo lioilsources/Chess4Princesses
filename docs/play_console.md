@@ -25,32 +25,41 @@ Release tagu (`release-android.yml`). Postup podpisu a tagů je v `docs/release.
 | Health | No health features |
 | Advertising ID | No (manifest nemá `AD_ID`, žádné SDK ho nepoužívá) |
 
-## 3. Target audience — pozor
-Play se ptá na věkové skupiny cílového publika a odpověď musí odpovídat skutečnosti.
-Popis appky říká „pro děti zhruba 4 až 8 let“ a listing ukazuje princezny a pohádkové
-armády. Když se vybere jen 13+, recenze to typicky vrátí jako *appeals to children* a
-appku stejně posune pod Families policy, jen s odkladem.
+## 3. Target audience — 13+, mimo Families
+Od 27. 12. 2026 není appka dětská (Olin: „nechci dětské appky“, pravidlo platí pro všechny
+appky od 23. 12.). Cílová skupina v Play je **13–15, 16–17 a 18+**, nikdy žádná skupina pod
+13 let, takže appka nespadá pod Families policy ani program „Designed for Families“.
+Appku používá rodič s dítětem; listing a texty to tak mají říkat (pro rodiče a jejich děti).
 
-Doporučení: zaškrtnout **5 and under** a **6–8** (případně i 9–12). Tím appka spadá pod
-Families policy. To ale **není** program „Designed for Families“ / „Teacher Approved“
-(ten je dobrovolný a nehlásíme se do něj). Požadavky Families policy appka už splňuje:
-- žádné reklamy, žádná analytická ani jiná SDK třetích stran;
-- žádný sběr osobních údajů, žádná poloha, žádné identifikátory zařízení;
-- privacy policy existuje a popisuje feed;
-- obsah je vhodný pro děti, žádné nákupy;
-- internet (feed partií) je volitelný a defaultně vypnutý.
+Na otázku „unintentionally appeal to children“ odpovědět podle listingu pravdivě; když ji Play
+přesto vrátí s tím, že listing láká děti, upravit listing (texty, obrázky), ne cílovou skupinu.
 
-Formulář se ještě zeptá, jestli listing neláká děti nechtěně („unintentionally appeal“).
-Pokud se zvolí dětské skupiny, tahle otázka odpadá.
+Do 27. 12. 2026 byla zaškrtnutá skupina 5 and under a 6–8 (Families policy). Změnu v Play
+Console dělá koordinační session, ne tohle repo.
 
 ## 4. Data safety
-- Does your app collect or share any of the required user data types? **No**
-- (vyplní se tím) Data encrypted in transit: Yes (feed jen přes HTTPS)
+Platí od prvního vydání s anonymními statistikami (`ol1n_telemetry`, `docs/telemetry.md`).
+Štítek se mění **ve stejném vydání**, které statistiky poprvé posílá (buildy s secrets
+`TELEMETRY_KEY` a `TELEMETRY_HOST`); starší vydání měla „No data collected“.
+
+- Does your app collect or share any of the required user data types? **Yes**
+- Collected types: **App activity → App interactions** (Usage Data) a
+  **App info and performance → Diagnostics**. Nic jiného (žádná poloha, kontakty,
+  identifikátory, fotky, osobní údaje).
+- Shared with third parties: **No**
+- Processed ephemerally: No (uchovávají se 12 měsíců, viz `docs/privacy.html`)
+- Required or optional: **Optional** (vypínač „Anonymní statistiky“ v Nastavení)
+- Purpose: **Analytics**
+- Linked to identity: ne (bez účtu, bez ID zařízení, relace má náhodné ID jen v paměti)
+- Used for tracking: ne
+- Data encrypted in transit: **Yes** (statistiky i feed jen přes HTTPS)
+- Users can request deletion: **No**, data jsou anonymní a nejde je dohledat
 - Account deletion: n/a (bez účtů)
 
-Odůvodnění: postup a nastavení zůstávají v `shared_preferences` na zařízení. Jediná síťová
-komunikace je volitelný feed `feed.ol1n.com`, který nedostává žádný identifikátor, cookie
-ani údaje o dítěti (viz `docs/privacy.html`, `docs/feed.md`).
+Odůvodnění: postup a nastavení zůstávají v `shared_preferences` na zařízení. Ven jdou jen
+anonymní statistiky na vlastní server provozovatele (StoreMetrics) a volitelný feed
+`feed.ol1n.com`, který nedostává žádný identifikátor, cookie ani údaje o dítěti (viz
+`docs/privacy.html`, `docs/feed.md`, `docs/telemetry.md`).
 
 ## 5. Store listing (Grow → Store presence → Main store listing)
 - Texty: `fastlane/metadata/android/<locale>/{title,short_description,full_description}.txt`

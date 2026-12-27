@@ -68,6 +68,8 @@
   "settingsClassic": "ಕ್ಲಾಸಿಕ್ ಚದುರಂಗದ ಕಾಯಿಗಳು",
   "settingsClassicHint": "ಆಟಗಳಲ್ಲಿ ಸೈನ್ಯದ ಪಾತ್ರಗಳ ಬದಲು.",
   "settingsRate": "ಆ್ಯಪ್‌ಗೆ ರೇಟಿಂಗ್ ನೀಡಿ",
+  "settingsStats": "ಅನಾಮಧೇಯ ಅಂಕಿಅಂಶಗಳು",
+  "settingsStatsHint": "ಯಾವ ಪಾಠಗಳು ಮತ್ತು ಪರದೆಗಳು ಬಳಕೆಯಾಗುತ್ತವೆ, ನಿಮ್ಮನ್ನು ಗುರುತಿಸುವ ಏನೂ ಇಲ್ಲ. ಆ್ಯಪ್ ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
   "parentGateTitle": "ಪೋಷಕರಿಗಾಗಿ",
   "parentGateAsk": "{a} × {b} ಎಷ್ಟು?",
   "liveBadge": "ನೇರ",

@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import 'package:cute_kid_fonts_flame/cute_kid_fonts_flame.dart';
 import 'package:flutter/material.dart';
@@ -20,6 +21,7 @@ import '../../core/games/pgn.dart';
 import '../../core/games/uci_reader.dart';
 import '../../core/net/feed_client.dart';
 import '../../core/settings/settings.dart';
+import '../../core/telemetry/telemetry.dart';
 import '../../core/voice/narrator.dart';
 import '../../l10n/app_localizations.dart';
 import '../battle/battle_overlay.dart';
@@ -62,6 +64,7 @@ class _LiveGameScreenState extends ConsumerState<LiveGameScreen> {
   Timer? _clockTimer;
   bool _offline = false;
   Object? _error;
+  final _telemetry = WatchTelemetry('live');
 
   @override
   void initState() {
@@ -104,10 +107,14 @@ class _LiveGameScreenState extends ConsumerState<LiveGameScreen> {
     });
     final existing = c;
     if (existing == null) {
+      _telemetry.started();
       final created = LiveController(
         g,
         onSfx: _sounds.play,
-        onWatched: (r) => ref.read(progressProvider.notifier).watchGame(r.id),
+        onWatched: (r) {
+          _telemetry.watched();
+          ref.read(progressProvider.notifier).watchGame(r.id);
+        },
         timer: widget.timer,
         now: widget.now,
         battlesOn: _settings.battlesShown,
@@ -130,6 +137,7 @@ class _LiveGameScreenState extends ConsumerState<LiveGameScreen> {
     _watch.dispose();
     _narrator?.stop();
     _sounds.music(Music.map);
+    _telemetry.left();
     c?.dispose();
     super.dispose();
   }
@@ -428,7 +436,10 @@ class _TopBar extends StatelessWidget {
             isSelected: c.chronicle,
             icon: const Icon(Icons.menu_book_outlined),
             selectedIcon: const Icon(Icons.menu_book_rounded),
-            onPressed: () => c.setChronicle(!c.chronicle),
+            onPressed: () {
+              if (!c.chronicle) Telemetry.feature('chronicle');
+              c.setChronicle(!c.chronicle);
+            },
           ),
         ],
       ),

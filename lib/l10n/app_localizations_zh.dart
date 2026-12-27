@@ -231,6 +231,12 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settingsRate => '给应用评分';
 
   @override
+  String get settingsStats => '匿名统计';
+
+  @override
+  String get settingsStatsHint => '仅记录使用了哪些课程和页面，不含任何可识别您身份的信息。有助于改进应用。';
+
+  @override
   String get parentGateTitle => '家长专用';
 
   @override
@@ -515,6 +521,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settingsRate => '為 App 評分';
+
+  @override
+  String get settingsStats => '匿名統計';
+
+  @override
+  String get settingsStatsHint => '僅記錄使用了哪些課程和畫面，不含任何可識別您身分的資訊。有助於改進應用程式。';
 
   @override
   String get parentGateTitle => '家長專用';

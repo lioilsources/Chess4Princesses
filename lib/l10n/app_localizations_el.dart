@@ -236,6 +236,13 @@ class AppLocalizationsEl extends AppLocalizations {
   String get settingsRate => 'Αξιολόγησε την εφαρμογή';
 
   @override
+  String get settingsStats => 'Ανώνυμα στατιστικά';
+
+  @override
+  String get settingsStatsHint =>
+      'Ποια μαθήματα και οθόνες χρησιμοποιούνται, τίποτα που σας ταυτοποιεί. Βοηθά να βελτιωθεί η εφαρμογή.';
+
+  @override
   String get parentGateTitle => 'Για γονείς';
 
   @override

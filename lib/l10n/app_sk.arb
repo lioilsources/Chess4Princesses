@@ -68,6 +68,8 @@
   "settingsClassic": "Klasické šachové figúrky",
   "settingsClassicHint": "V partiách namiesto postáv armád.",
   "settingsRate": "Ohodnotiť appku",
+  "settingsStats": "Anonymné štatistiky",
+  "settingsStatsHint": "Ktoré lekcie a obrazovky sa používajú, nič, čo by vás identifikovalo. Pomáha zlepšiť aplikáciu.",
   "parentGateTitle": "Pre rodičov",
   "parentGateAsk": "Koľko je {a} × {b}?",
   "liveBadge": "Naživo",

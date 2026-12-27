@@ -68,6 +68,8 @@
   "settingsClassic": "Klasik satranç taşları",
   "settingsClassicHint": "Oyunlarda ordu karakterlerinin yerine.",
   "settingsRate": "Uygulamayı değerlendir",
+  "settingsStats": "Anonim istatistikler",
+  "settingsStatsHint": "Hangi derslerin ve ekranların kullanıldığı, sizi tanımlayan hiçbir şey yok. Uygulamayı geliştirmeye yardımcı olur.",
   "parentGateTitle": "Ebeveynler için",
   "parentGateAsk": "{a} × {b} kaç eder?",
   "liveBadge": "Canlı",

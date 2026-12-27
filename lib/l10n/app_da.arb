@@ -68,6 +68,8 @@
   "settingsClassic": "Klassiske skakbrikker",
   "settingsClassicHint": "I partier i stedet for hærenes figurer.",
   "settingsRate": "Bedøm appen",
+  "settingsStats": "Anonym statistik",
+  "settingsStatsHint": "Hvilke lektioner og skærme der bruges, intet der identificerer dig. Hjælper med at forbedre appen.",
   "parentGateTitle": "For forældre",
   "parentGateAsk": "Hvad er {a} × {b}?",
   "liveBadge": "Live",

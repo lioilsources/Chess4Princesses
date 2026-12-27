@@ -235,6 +235,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get settingsRate => 'Valora l\'app';
 
   @override
+  String get settingsStats => 'Estadístiques anònimes';
+
+  @override
+  String get settingsStatsHint =>
+      'Quines lliçons i pantalles es fan servir, res que t\'identifiqui. Ajuda a millorar l\'app.';
+
+  @override
   String get parentGateTitle => 'Per als pares';
 
   @override

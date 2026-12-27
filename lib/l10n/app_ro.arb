@@ -68,6 +68,8 @@
   "settingsClassic": "Piese de șah clasice",
   "settingsClassicHint": "În partide, în locul personajelor armatelor.",
   "settingsRate": "Evaluează aplicația",
+  "settingsStats": "Statistici anonime",
+  "settingsStatsHint": "Ce lecții și ecrane sunt folosite, nimic care să te identifice. Ajută la îmbunătățirea aplicației.",
   "parentGateTitle": "Pentru părinți",
   "parentGateAsk": "Cât fac {a} × {b}?",
   "liveBadge": "În direct",

@@ -12,6 +12,7 @@ import '../../core/chess/types.dart';
 import '../../core/lessons/lesson.dart';
 import '../../core/lessons/lesson_engine.dart';
 import '../../core/liveops/liveops.dart';
+import '../../core/telemetry/telemetry.dart';
 import '../../core/voice/narrator.dart';
 import '../../l10n/app_localizations.dart';
 import '../battle/battle_overlay.dart';
@@ -55,12 +56,20 @@ class _LessonView extends ConsumerStatefulWidget {
 
 class _LessonViewState extends ConsumerState<_LessonView> {
   late LessonController c = _newController();
+  LessonTelemetry? _telemetry;
 
-  LessonController _newController() => LessonController(
+  LessonController _newController() {
+    final again = (ref.read(progressProvider).value?.starsOf(widget.lesson.id) ?? 0) > 0;
+    _telemetry = LessonTelemetry(widget.lesson, again: again)..started();
+    return _controller();
+  }
+
+  LessonController _controller() => LessonController(
     widget.lesson,
     onFinished: (stars) {
+      _telemetry?.finished(stars);
       ref.read(progressProvider.notifier).completeLesson(widget.lesson, stars);
-      // Counts towards the review rules only; a kids app never prompts the child.
+      // Counts towards the review rules (no automatic prompt).
       Ol1nLiveOps.coreAction(kLessonCompleted);
     },
     onSfx: _sounds.play,
@@ -70,6 +79,7 @@ class _LessonViewState extends ConsumerState<_LessonView> {
   late final Sounds _sounds = ref.read(soundsProvider);
 
   void _changed() {
+    _telemetry?.progress(c.session.taskIndex);
     setState(() {});
     _speak();
   }
@@ -89,6 +99,7 @@ class _LessonViewState extends ConsumerState<_LessonView> {
   void dispose() {
     _narrator?.stop();
     _sounds.music(Music.map);
+    _telemetry?.left();
     c.dispose();
     super.dispose();
   }

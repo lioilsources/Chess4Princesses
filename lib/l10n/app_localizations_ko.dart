@@ -231,6 +231,13 @@ class AppLocalizationsKo extends AppLocalizations {
   String get settingsRate => '앱 평가하기';
 
   @override
+  String get settingsStats => '익명 통계';
+
+  @override
+  String get settingsStatsHint =>
+      '어떤 레슨과 화면이 쓰이는지만 보내며, 개인을 식별하는 정보는 없습니다. 앱 개선에 도움이 됩니다.';
+
+  @override
   String get parentGateTitle => '부모님용';
 
   @override

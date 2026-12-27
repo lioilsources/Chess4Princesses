@@ -234,6 +234,13 @@ class AppLocalizationsSk extends AppLocalizations {
   String get settingsRate => 'Ohodnotiť appku';
 
   @override
+  String get settingsStats => 'Anonymné štatistiky';
+
+  @override
+  String get settingsStatsHint =>
+      'Ktoré lekcie a obrazovky sa používajú, nič, čo by vás identifikovalo. Pomáha zlepšiť aplikáciu.';
+
+  @override
   String get parentGateTitle => 'Pre rodičov';
 
   @override

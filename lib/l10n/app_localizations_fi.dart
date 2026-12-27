@@ -233,6 +233,13 @@ class AppLocalizationsFi extends AppLocalizations {
   String get settingsRate => 'Arvioi sovellus';
 
   @override
+  String get settingsStats => 'Nimettömät tilastot';
+
+  @override
+  String get settingsStatsHint =>
+      'Mitä oppitunteja ja näkymiä käytetään, ei mitään, mikä tunnistaisi sinut. Auttaa parantamaan sovellusta.';
+
+  @override
   String get parentGateTitle => 'Vanhemmille';
 
   @override

@@ -234,6 +234,13 @@ class AppLocalizationsPl extends AppLocalizations {
   String get settingsRate => 'Oceń aplikację';
 
   @override
+  String get settingsStats => 'Anonimowe statystyki';
+
+  @override
+  String get settingsStatsHint =>
+      'Które lekcje i ekrany są używane, nic, co by cię identyfikowało. Pomaga ulepszać aplikację.';
+
+  @override
   String get parentGateTitle => 'Dla rodziców';
 
   @override

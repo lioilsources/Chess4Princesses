@@ -235,6 +235,13 @@ class AppLocalizationsNb extends AppLocalizations {
   String get settingsRate => 'Vurder appen';
 
   @override
+  String get settingsStats => 'Anonym statistikk';
+
+  @override
+  String get settingsStatsHint =>
+      'Hvilke leksjoner og skjermer som brukes, ingenting som identifiserer deg. Hjelper med å forbedre appen.';
+
+  @override
   String get parentGateTitle => 'For foreldre';
 
   @override

@@ -68,6 +68,8 @@
   "settingsClassic": "经典国际象棋棋子",
   "settingsClassicHint": "在对局中代替军队角色。",
   "settingsRate": "给应用评分",
+  "settingsStats": "匿名统计",
+  "settingsStatsHint": "仅记录使用了哪些课程和页面，不含任何可识别您身份的信息。有助于改进应用。",
   "parentGateTitle": "家长专用",
   "parentGateAsk": "{a} × {b} 等于多少？",
   "liveBadge": "直播",

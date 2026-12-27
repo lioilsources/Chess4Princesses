@@ -68,6 +68,8 @@
   "settingsClassic": "क्लासिक बुद्धिबळाचे मोहरे",
   "settingsClassicHint": "डावांमध्ये सैन्याच्या पात्रांऐवजी.",
   "settingsRate": "अ‍ॅपला रेटिंग द्या",
+  "settingsStats": "निनावी आकडेवारी",
+  "settingsStatsHint": "कोणते धडे आणि स्क्रीन वापरले जातात, तुमची ओळख पटवणारे काहीही नाही. अ‍ॅप सुधारण्यास मदत करते.",
   "parentGateTitle": "पालकांसाठी",
   "parentGateAsk": "{a} × {b} किती?",
   "liveBadge": "थेट",
