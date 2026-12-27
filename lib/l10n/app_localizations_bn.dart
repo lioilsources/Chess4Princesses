@@ -232,6 +232,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get settingsRate => 'অ্যাপটিকে রেটিং দিন';
 
   @override
+  String get settingsStats => 'বেনামী পরিসংখ্যান';
+
+  @override
+  String get settingsStatsHint =>
+      'কোন পাঠ ও স্ক্রিন ব্যবহার হয়, আপনাকে শনাক্ত করে এমন কিছু নয়। অ্যাপটি উন্নত করতে সাহায্য করে।';
+
+  @override
   String get parentGateTitle => 'অভিভাবকদের জন্য';
 
   @override

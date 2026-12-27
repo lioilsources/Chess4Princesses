@@ -68,6 +68,8 @@
   "settingsClassic": "ふつうの チェスのこま",
   "settingsClassicHint": "しあいで ぐんたいの キャラクターの かわりに。",
   "settingsRate": "アプリを評価する",
+  "settingsStats": "匿名の統計",
+  "settingsStatsHint": "どのレッスンや画面が使われているかだけで、個人を特定する情報は含みません。アプリの改善に役立ちます。",
   "parentGateTitle": "保護者の方へ",
   "parentGateAsk": "{a} × {b} はいくつ？",
   "liveBadge": "ライブ",

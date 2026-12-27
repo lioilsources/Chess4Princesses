@@ -68,6 +68,8 @@
   "settingsClassic": "ਕਲਾਸਿਕ ਸ਼ਤਰੰਜ ਦੇ ਮੋਹਰੇ",
   "settingsClassicHint": "ਖੇਡਾਂ ਵਿੱਚ ਫ਼ੌਜ ਦੇ ਕਿਰਦਾਰਾਂ ਦੀ ਥਾਂ।",
   "settingsRate": "ਐਪ ਨੂੰ ਰੇਟਿੰਗ ਦਿਓ",
+  "settingsStats": "ਗੁਮਨਾਮ ਅੰਕੜੇ",
+  "settingsStatsHint": "ਕਿਹੜੇ ਪਾਠ ਅਤੇ ਸਕ੍ਰੀਨਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਤੁਹਾਡੀ ਪਛਾਣ ਦੱਸਣ ਵਾਲਾ ਕੁਝ ਨਹੀਂ। ਐਪ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।",
   "parentGateTitle": "ਮਾਪਿਆਂ ਲਈ",
   "parentGateAsk": "{a} × {b} ਕਿੰਨੇ ਹੁੰਦੇ ਹਨ?",
   "liveBadge": "ਲਾਈਵ",

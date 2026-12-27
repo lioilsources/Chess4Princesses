@@ -231,6 +231,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get settingsRate => 'アプリを評価する';
 
   @override
+  String get settingsStats => '匿名の統計';
+
+  @override
+  String get settingsStatsHint =>
+      'どのレッスンや画面が使われているかだけで、個人を特定する情報は含みません。アプリの改善に役立ちます。';
+
+  @override
   String get parentGateTitle => '保護者の方へ';
 
   @override

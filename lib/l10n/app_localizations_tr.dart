@@ -235,6 +235,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get settingsRate => 'Uygulamayı değerlendir';
 
   @override
+  String get settingsStats => 'Anonim istatistikler';
+
+  @override
+  String get settingsStatsHint =>
+      'Hangi derslerin ve ekranların kullanıldığı, sizi tanımlayan hiçbir şey yok. Uygulamayı geliştirmeye yardımcı olur.';
+
+  @override
   String get parentGateTitle => 'Ebeveynler için';
 
   @override

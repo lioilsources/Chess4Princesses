@@ -234,6 +234,13 @@ class AppLocalizationsUr extends AppLocalizations {
   String get settingsRate => 'ایپ کو ریٹ کریں';
 
   @override
+  String get settingsStats => 'گمنام اعداد و شمار';
+
+  @override
+  String get settingsStatsHint =>
+      'کون سے اسباق اور اسکرینیں استعمال ہوتی ہیں، آپ کی شناخت ظاہر کرنے والی کوئی چیز نہیں۔ ایپ کو بہتر بنانے میں مدد کرتا ہے۔';
+
+  @override
   String get parentGateTitle => 'والدین کے لیے';
 
   @override

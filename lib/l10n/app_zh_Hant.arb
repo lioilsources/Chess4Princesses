@@ -68,6 +68,8 @@
   "settingsClassic": "經典西洋棋棋子",
   "settingsClassicHint": "在對局中取代軍隊角色。",
   "settingsRate": "為 App 評分",
+  "settingsStats": "匿名統計",
+  "settingsStatsHint": "僅記錄使用了哪些課程和畫面，不含任何可識別您身分的資訊。有助於改進應用程式。",
   "parentGateTitle": "家長專用",
   "parentGateAsk": "{a} × {b} 等於多少？",
   "liveBadge": "直播",

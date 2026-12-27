@@ -101,6 +101,14 @@
     source's cloud evaluation behind `/v1/advice` (no human commentary exists in the feed).
     This overrides SLAVNE_PARTIE_PLAN §6 "no move-by-move live watching for the child".
     Parent settings: battles on/off, classic pieces in games (replay and live).
+22. **Not a kids app, anonymous statistics (27. 12. 2026).** Olin: no app is a kids app
+    (23. 12., "nechci dětské appky"), and every live app measures (27. 12.). PrincessChess is for
+    parents with their children: Play target audience 13+ outside Families, never the App Store
+    Kids category, `kids: false` in ol1n_liveops (still no automatic review prompt; the rate row
+    keeps its parent gate). It sends anonymous usage statistics through `ol1n_telemetry`
+    (`docs/telemetry.md`): lessons as the `lesson` flow, famous and live games as `watch`, the
+    first finished lesson as activation, a settings switch to turn them off. This overrides the
+    kids-category reasoning of decision 19; the library stays free.
 
 ## Open questions for Ol1n (PLAN §8 + BATTLES §7) — with recommendations
 

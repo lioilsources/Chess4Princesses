@@ -2,6 +2,7 @@ import 'package:cute_kid_fonts_flame/cute_kid_fonts_flame.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../../app/content_lang.dart';
 import '../../app/providers.dart';
@@ -132,7 +133,10 @@ class _LiveShelf extends ConsumerWidget {
         children: [
           SwitchListTile(
             value: on,
-            onChanged: (v) => ref.read(liveEnabledProvider.notifier).set(v),
+            onChanged: (v) {
+              if (v) Telemetry.feature('live_on');
+              ref.read(liveEnabledProvider.notifier).set(v);
+            },
             title: Text(l10n.liveSwitch),
             subtitle: on ? null : Text(l10n.liveSwitchHint),
             secondary: const Icon(Icons.wifi_rounded),

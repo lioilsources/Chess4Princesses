@@ -68,6 +68,8 @@
   "settingsClassic": "Klassieke schaakstukken",
   "settingsClassicHint": "In partijen in plaats van de legerfiguren.",
   "settingsRate": "Beoordeel de app",
+  "settingsStats": "Anonieme statistieken",
+  "settingsStatsHint": "Welke lessen en schermen worden gebruikt, niets wat jou identificeert. Helpt de app te verbeteren.",
   "parentGateTitle": "Voor ouders",
   "parentGateAsk": "Hoeveel is {a} × {b}?",
   "liveBadge": "Live",

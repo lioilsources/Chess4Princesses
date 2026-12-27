@@ -68,6 +68,8 @@
   "settingsClassic": "כלי שחמט קלאסיים",
   "settingsClassicHint": "במשחקים במקום דמויות הצבאות.",
   "settingsRate": "דרגו את האפליקציה",
+  "settingsStats": "סטטיסטיקה אנונימית",
+  "settingsStatsHint": "באילו שיעורים ומסכים משתמשים, שום דבר שמזהה אותך. עוזר לשפר את האפליקציה.",
   "parentGateTitle": "להורים",
   "parentGateAsk": "כמה זה {a} × {b}?",
   "liveBadge": "שידור חי",

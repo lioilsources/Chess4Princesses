@@ -68,6 +68,8 @@
   "settingsClassic": "Bidak catur klasik",
   "settingsClassicHint": "Di partai, menggantikan tokoh pasukan.",
   "settingsRate": "Beri nilai aplikasi",
+  "settingsStats": "Statistik anonim",
+  "settingsStatsHint": "Pelajaran dan layar mana yang dipakai, tanpa apa pun yang mengidentifikasi Anda. Membantu meningkatkan aplikasi.",
   "parentGateTitle": "Untuk orang tua",
   "parentGateAsk": "Berapa {a} × {b}?",
   "liveBadge": "Langsung",

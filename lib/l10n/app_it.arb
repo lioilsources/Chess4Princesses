@@ -68,6 +68,8 @@
   "settingsClassic": "Pezzi degli scacchi classici",
   "settingsClassicHint": "Nelle partite, al posto dei personaggi degli eserciti.",
   "settingsRate": "Valuta l'app",
+  "settingsStats": "Statistiche anonime",
+  "settingsStatsHint": "Quali lezioni e schermate vengono usate, niente che ti identifichi. Aiuta a migliorare l'app.",
   "parentGateTitle": "Per i genitori",
   "parentGateAsk": "Quanto fa {a} × {b}?",
   "liveBadge": "In diretta",

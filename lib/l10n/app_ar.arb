@@ -68,6 +68,8 @@
   "settingsClassic": "قطع شطرنج كلاسيكية",
   "settingsClassicHint": "في المباريات بدلًا من شخصيات الجيوش.",
   "settingsRate": "قيّم التطبيق",
+  "settingsStats": "إحصاءات مجهولة الهوية",
+  "settingsStatsHint": "أي الدروس والشاشات تُستخدم، دون أي شيء يحدد هويتك. تساعد على تحسين التطبيق.",
   "parentGateTitle": "للوالدين",
   "parentGateAsk": "كم يساوي {a} × {b}؟",
   "liveBadge": "مباشر",

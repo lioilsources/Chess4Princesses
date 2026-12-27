@@ -233,6 +233,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String get settingsRate => 'Ohodnotit appku';
 
   @override
+  String get settingsStats => 'Anonymní statistiky';
+
+  @override
+  String get settingsStatsHint =>
+      'Které lekce a obrazovky se používají, nic, co by vás identifikovalo. Pomáhá zlepšit appku.';
+
+  @override
   String get parentGateTitle => 'Pro rodiče';
 
   @override

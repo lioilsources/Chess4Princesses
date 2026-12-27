@@ -72,11 +72,11 @@ jobs:
 
       - name: Build release AAB
         working-directory: .
-        run: flutter build appbundle --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }} --dart-define=APP_VERSION="$BUILD_NAME"
+        run: flutter build appbundle --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }} --dart-define=APP_VERSION="$BUILD_NAME" --dart-define=TELEMETRY_KEY=${{ secrets.TELEMETRY_KEY }} --dart-define=TELEMETRY_HOST=${{ secrets.TELEMETRY_HOST }}
 
       - name: Build release APK
         working-directory: .
-        run: flutter build apk --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }} --dart-define=APP_VERSION="$BUILD_NAME"
+        run: flutter build apk --release --build-name="$BUILD_NAME" --build-number=${{ github.run_number }} --dart-define=FEED_BASE_URL=${{ vars.FEED_BASE_URL }} --dart-define=APP_VERSION="$BUILD_NAME" --dart-define=TELEMETRY_KEY=${{ secrets.TELEMETRY_KEY }} --dart-define=TELEMETRY_HOST=${{ secrets.TELEMETRY_HOST }}
 
       - name: Verify APK signing certificate
         run: |

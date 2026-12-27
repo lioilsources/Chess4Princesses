@@ -231,6 +231,13 @@ class AppLocalizationsMr extends AppLocalizations {
   String get settingsRate => 'अ‍ॅपला रेटिंग द्या';
 
   @override
+  String get settingsStats => 'निनावी आकडेवारी';
+
+  @override
+  String get settingsStatsHint =>
+      'कोणते धडे आणि स्क्रीन वापरले जातात, तुमची ओळख पटवणारे काहीही नाही. अ‍ॅप सुधारण्यास मदत करते.';
+
+  @override
   String get parentGateTitle => 'पालकांसाठी';
 
   @override

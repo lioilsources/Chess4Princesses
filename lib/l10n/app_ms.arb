@@ -68,6 +68,8 @@
   "settingsClassic": "Buah catur klasik",
   "settingsClassicHint": "Dalam permainan, menggantikan watak tentera.",
   "settingsRate": "Nilai aplikasi",
+  "settingsStats": "Statistik tanpa nama",
+  "settingsStatsHint": "Pelajaran dan skrin mana yang digunakan, tiada apa-apa yang mengenal pasti anda. Membantu menambah baik apl.",
   "parentGateTitle": "Untuk ibu bapa",
   "parentGateAsk": "Berapakah {a} × {b}?",
   "liveBadge": "Langsung",

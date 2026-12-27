@@ -68,6 +68,8 @@
   "settingsClassic": "클래식 체스 말",
   "settingsClassicHint": "대국에서 군대 캐릭터 대신 보여요.",
   "settingsRate": "앱 평가하기",
+  "settingsStats": "익명 통계",
+  "settingsStatsHint": "어떤 레슨과 화면이 쓰이는지만 보내며, 개인을 식별하는 정보는 없습니다. 앱 개선에 도움이 됩니다.",
   "parentGateTitle": "부모님용",
   "parentGateAsk": "{a} × {b}는 얼마인가요?",
   "liveBadge": "라이브",

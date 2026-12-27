@@ -68,6 +68,8 @@
   "settingsClassic": "Piezas de ajedrez clásicas",
   "settingsClassicHint": "En las partidas, en lugar de los personajes de los ejércitos.",
   "settingsRate": "Valorar la app",
+  "settingsStats": "Estadísticas anónimas",
+  "settingsStatsHint": "Qué lecciones y pantallas se usan, nada que te identifique. Ayuda a mejorar la app.",
   "parentGateTitle": "Para padres",
   "parentGateAsk": "¿Cuánto es {a} × {b}?",
   "liveBadge": "En directo",

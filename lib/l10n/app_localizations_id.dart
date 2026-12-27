@@ -235,6 +235,13 @@ class AppLocalizationsId extends AppLocalizations {
   String get settingsRate => 'Beri nilai aplikasi';
 
   @override
+  String get settingsStats => 'Statistik anonim';
+
+  @override
+  String get settingsStatsHint =>
+      'Pelajaran dan layar mana yang dipakai, tanpa apa pun yang mengidentifikasi Anda. Membantu meningkatkan aplikasi.';
+
+  @override
   String get parentGateTitle => 'Untuk orang tua';
 
   @override

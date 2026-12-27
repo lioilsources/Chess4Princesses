@@ -68,6 +68,8 @@
   "settingsClassic": "Peces d'escacs clàssiques",
   "settingsClassicHint": "A les partides, en lloc dels personatges dels exèrcits.",
   "settingsRate": "Valora l'app",
+  "settingsStats": "Estadístiques anònimes",
+  "settingsStatsHint": "Quines lliçons i pantalles es fan servir, res que t'identifiqui. Ajuda a millorar l'app.",
   "parentGateTitle": "Per als pares",
   "parentGateAsk": "Quant fa {a} × {b}?",
   "liveBadge": "En directe",

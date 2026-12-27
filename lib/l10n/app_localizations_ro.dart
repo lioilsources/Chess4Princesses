@@ -235,6 +235,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get settingsRate => 'Evaluează aplicația';
 
   @override
+  String get settingsStats => 'Statistici anonime';
+
+  @override
+  String get settingsStatsHint =>
+      'Ce lecții și ecrane sunt folosite, nimic care să te identifice. Ajută la îmbunătățirea aplicației.';
+
+  @override
   String get parentGateTitle => 'Pentru părinți';
 
   @override

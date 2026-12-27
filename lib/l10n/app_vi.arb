@@ -68,6 +68,8 @@
   "settingsClassic": "Quân cờ vua cổ điển",
   "settingsClassicHint": "Trong ván cờ, thay cho các nhân vật của đội quân.",
   "settingsRate": "Đánh giá ứng dụng",
+  "settingsStats": "Thống kê ẩn danh",
+  "settingsStatsHint": "Bài học và màn hình nào được dùng, không có gì nhận dạng bạn. Giúp cải thiện ứng dụng.",
   "parentGateTitle": "Dành cho phụ huynh",
   "parentGateAsk": "{a} × {b} bằng bao nhiêu?",
   "liveBadge": "Trực tiếp",

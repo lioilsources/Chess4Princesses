@@ -68,6 +68,8 @@
   "settingsClassic": "क्लासिक शतरंज के मोहरे",
   "settingsClassicHint": "खेलों में सेना के पात्रों की जगह।",
   "settingsRate": "ऐप को रेटिंग दें",
+  "settingsStats": "गुमनाम आँकड़े",
+  "settingsStatsHint": "कौन से पाठ और स्क्रीन इस्तेमाल होते हैं, आपकी पहचान बताने वाला कुछ नहीं। ऐप को बेहतर बनाने में मदद करता है।",
   "parentGateTitle": "माता-पिता के लिए",
   "parentGateAsk": "{a} × {b} कितना होता है?",
   "liveBadge": "लाइव",

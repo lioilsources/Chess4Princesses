@@ -588,6 +588,18 @@ abstract class AppLocalizations {
   /// **'Ohodnotit appku'**
   String get settingsRate;
 
+  /// Settings switch: anonymous usage statistics on or off. Shown only in builds that can send them.
+  ///
+  /// In cs, this message translates to:
+  /// **'Anonymní statistiky'**
+  String get settingsStats;
+
+  /// No description provided for @settingsStatsHint.
+  ///
+  /// In cs, this message translates to:
+  /// **'Které lekce a obrazovky se používají, nic, co by vás identifikovalo. Pomáhá zlepšit appku.'**
+  String get settingsStatsHint;
+
   /// No description provided for @parentGateTitle.
   ///
   /// In cs, this message translates to:

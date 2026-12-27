@@ -234,6 +234,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get settingsRate => 'ऐप को रेटिंग दें';
 
   @override
+  String get settingsStats => 'गुमनाम आँकड़े';
+
+  @override
+  String get settingsStatsHint =>
+      'कौन से पाठ और स्क्रीन इस्तेमाल होते हैं, आपकी पहचान बताने वाला कुछ नहीं। ऐप को बेहतर बनाने में मदद करता है।';
+
+  @override
   String get parentGateTitle => 'माता-पिता के लिए';
 
   @override

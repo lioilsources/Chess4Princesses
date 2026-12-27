@@ -68,6 +68,8 @@
   "settingsClassic": "ক্লাসিক দাবার ঘুঁটি",
   "settingsClassicHint": "খেলায় সেনাবাহিনীর চরিত্রের বদলে।",
   "settingsRate": "অ্যাপটিকে রেটিং দিন",
+  "settingsStats": "বেনামী পরিসংখ্যান",
+  "settingsStatsHint": "কোন পাঠ ও স্ক্রিন ব্যবহার হয়, আপনাকে শনাক্ত করে এমন কিছু নয়। অ্যাপটি উন্নত করতে সাহায্য করে।",
   "parentGateTitle": "অভিভাবকদের জন্য",
   "parentGateAsk": "{a} × {b} কত?",
   "liveBadge": "সরাসরি",

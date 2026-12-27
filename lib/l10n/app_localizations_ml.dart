@@ -236,6 +236,13 @@ class AppLocalizationsMl extends AppLocalizations {
   String get settingsRate => 'ആപ്പ് റേറ്റ് ചെയ്യുക';
 
   @override
+  String get settingsStats => 'അജ്ഞാത സ്ഥിതിവിവരക്കണക്കുകൾ';
+
+  @override
+  String get settingsStatsHint =>
+      'ഏതൊക്കെ പാഠങ്ങളും സ്ക്രീനുകളും ഉപയോഗിക്കുന്നു, നിങ്ങളെ തിരിച്ചറിയുന്ന ഒന്നുമില്ല. ആപ്പ് മെച്ചപ്പെടുത്താൻ സഹായിക്കുന്നു.';
+
+  @override
   String get parentGateTitle => 'രക്ഷിതാക്കൾക്ക്';
 
   @override

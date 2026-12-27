@@ -234,6 +234,13 @@ class AppLocalizationsTe extends AppLocalizations {
   String get settingsRate => 'యాప్‌కు రేటింగ్ ఇవ్వండి';
 
   @override
+  String get settingsStats => 'అనామక గణాంకాలు';
+
+  @override
+  String get settingsStatsHint =>
+      'ఏ పాఠాలు, స్క్రీన్‌లు వాడతారు, మిమ్మల్ని గుర్తించేది ఏదీ లేదు. యాప్‌ను మెరుగుపరచడానికి సహాయపడుతుంది.';
+
+  @override
   String get parentGateTitle => 'తల్లిదండ్రుల కోసం';
 
   @override

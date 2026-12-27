@@ -68,6 +68,8 @@
   "settingsClassic": "หมากรุกแบบคลาสสิก",
   "settingsClassicHint": "ในเกมแทนตัวละครของกองทัพ",
   "settingsRate": "ให้คะแนนแอป",
+  "settingsStats": "สถิติแบบไม่ระบุตัวตน",
+  "settingsStatsHint": "บทเรียนและหน้าจอใดที่ถูกใช้ ไม่มีสิ่งใดที่ระบุตัวคุณ ช่วยปรับปรุงแอป",
   "parentGateTitle": "สำหรับผู้ปกครอง",
   "parentGateAsk": "{a} × {b} เท่ากับเท่าไร",
   "liveBadge": "สด",

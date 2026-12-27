@@ -231,6 +231,13 @@ class AppLocalizationsHe extends AppLocalizations {
   String get settingsRate => 'דרגו את האפליקציה';
 
   @override
+  String get settingsStats => 'סטטיסטיקה אנונימית';
+
+  @override
+  String get settingsStatsHint =>
+      'באילו שיעורים ומסכים משתמשים, שום דבר שמזהה אותך. עוזר לשפר את האפליקציה.';
+
+  @override
   String get parentGateTitle => 'להורים';
 
   @override

@@ -238,6 +238,13 @@ class AppLocalizationsTa extends AppLocalizations {
   String get settingsRate => 'செயலியை மதிப்பிடுங்கள்';
 
   @override
+  String get settingsStats => 'அநாமதேய புள்ளிவிவரங்கள்';
+
+  @override
+  String get settingsStatsHint =>
+      'எந்தப் பாடங்களும் திரைகளும் பயன்படுத்தப்படுகின்றன, உங்களை அடையாளம் காட்டும் எதுவும் இல்லை. செயலியை மேம்படுத்த உதவுகிறது.';
+
+  @override
   String get parentGateTitle => 'பெற்றோருக்கு';
 
   @override

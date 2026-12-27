@@ -68,6 +68,8 @@
   "settingsClassic": "Classic chess pieces",
   "settingsClassicHint": "In games, instead of the army characters.",
   "settingsRate": "Rate the app",
+  "settingsStats": "Anonymous statistics",
+  "settingsStatsHint": "Which lessons and screens are used, nothing that identifies you. Helps improve the app.",
   "parentGateTitle": "For parents",
   "parentGateAsk": "What is {a} × {b}?",
   "liveBadge": "Live",

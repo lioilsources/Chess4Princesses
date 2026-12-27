@@ -234,6 +234,13 @@ class AppLocalizationsRu extends AppLocalizations {
   String get settingsRate => 'Оценить приложение';
 
   @override
+  String get settingsStats => 'Анонимная статистика';
+
+  @override
+  String get settingsStatsHint =>
+      'Какие уроки и экраны используются, ничего, что могло бы вас идентифицировать. Помогает улучшить приложение.';
+
+  @override
   String get parentGateTitle => 'Для родителей';
 
   @override

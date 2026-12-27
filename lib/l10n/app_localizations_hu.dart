@@ -236,6 +236,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get settingsRate => 'Értékeld az appot';
 
   @override
+  String get settingsStats => 'Névtelen statisztika';
+
+  @override
+  String get settingsStatsHint =>
+      'Mely leckéket és képernyőket használják, semmi, ami azonosítana. Segít jobbá tenni az alkalmazást.';
+
+  @override
   String get parentGateTitle => 'Szülőknek';
 
   @override

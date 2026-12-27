@@ -3,7 +3,7 @@
 <!-- Max 80 řádků. Co se nevejde, jde do docs/ a sem jeden odkaz. Veřejné repo: žádné LAN IP, domovské cesty, ID. -->
 
 ## Účel
-Flutter app (iOS + Android) that teaches a 5-year-old chess through story lessons, mini-games and battle animations between character armies. Offline, no ads, no trackers.
+Flutter app (iOS + Android) that teaches a 5-year-old chess through story lessons, mini-games and battle animations between character armies. Offline, no ads, no third-party trackers; anonymous usage statistics via `ol1n_telemetry` → `docs/telemetry.md`. Not a kids app (Play 13+, no App Store Kids category).
 
 ## Build a test
 ```
@@ -16,7 +16,7 @@ Voice clips are generated on SPARK through the broker (`sparkctl exec … -- pyt
 
 ## Mapa
 - `lib/app/` router, providers, app shell
-- `lib/core/` chess rules, bots, lessons (engine, solver, lint), progress, armies, voice
+- `lib/core/` chess rules, bots, lessons (engine, solver, lint), progress, armies, voice, liveops, telemetry (dictionary = `docs/telemetry.md`, test keeps them equal)
 - `lib/core/games/` PGN, game records, moments, library (famous games) → `Prompts/05-SLAVNE_PARTIE_PLAN.md`, `docs/games_schema.md`; data in `data/games/`, built by `tool/games/build.dart`
 - `lib/features/` map, lesson, board, battle (Flame), army, games (hall, replay, live mode → `Prompts/06-ZIVY_PRENOS_PLAN.md`), settings
 - `feed/` live relay (Cloudflare Worker) → `docs/feed.md`; local stand-in `dart run tool/fake_feed.dart`

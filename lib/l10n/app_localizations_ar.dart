@@ -233,6 +233,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settingsRate => 'قيّم التطبيق';
 
   @override
+  String get settingsStats => 'إحصاءات مجهولة الهوية';
+
+  @override
+  String get settingsStatsHint =>
+      'أي الدروس والشاشات تُستخدم، دون أي شيء يحدد هويتك. تساعد على تحسين التطبيق.';
+
+  @override
   String get parentGateTitle => 'للوالدين';
 
   @override
